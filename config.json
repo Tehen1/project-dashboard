@@ -1,0 +1,26 @@
+{
+  "categories": [
+    "Web3/Blockchain",
+    "AI/ML",
+    "Infrastructure",
+    "Web Application",
+    "Developer Tools",
+    "WordPress/CMS",
+    "Other"
+  ],
+  "category_map": {
+    "fixierun": "Web3/Blockchain",
+    "rhymechain": "Web3/Blockchain",
+    "seobiz": "Web Application",
+    "seo-sea": "Web Application",
+    "mushroom": "Web Application",
+    "zkevm": "Web3/Blockchain",
+    "langchain": "AI/ML",
+    "agent": "AI/ML",
+    "infra": "Infrastructure",
+    "terraform": "Infrastructure",
+    "k8s": "Infrastructure",
+    "wordpress": "WordPress/CMS",
+    "wp-": "WordPress/CMS"
+  }
+}
